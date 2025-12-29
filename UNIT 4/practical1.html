@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation </title>
+</head>
+<body>
+
+<h2 id="title">Welcome</h2>
+
+<p class="info">.hellow everyone</p>
+
+<button onclick="changeContent()">Change Content</button>
+
+<script>
+    function changeContent() {
+
+
+        let heading = document.getElementById("title");
+        heading.innerHTML = "DOM Manipulation Successful";
+
+    
+        let paragraph = document.querySelector(".info");
+        paragraph.innerHTML = "this is archana choure";
+
+        
+        document.querySelector("button").innerHTML = "Content Changed";
+    }
+</script>
+
+</body>
+</html>

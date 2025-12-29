@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Page</title>
+
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .container {
+            padding: 1rem;
+        }
+
+        .box {
+            background-color: white;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+        }
+
+
+        @media (min-width: 600px) {
+            .container {
+                display: flex;
+                gap: 1rem;
+            }
+
+            .box {
+                width: 50%;
+            }
+        }
+
+        
+        @media (min-width: 900px) {
+            .box {
+                width: 33.33%;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Responsive Web Page</h1>
+        <p>Mobile First Design</p>
+    </header>
+
+    <div class="container">
+        <div class="box">
+            <h3>Box 1</h3>
+            <p>This layout is mobile first and responsive.</p>
+        </div>
+
+        <div class="box">
+            <h3>Box 2</h3>
+            <p>Media queries are used for tablet and desktop.</p>
+        </div>
+
+        <div class="box">
+            <h3>Box 3</h3>
+            <p>Flexible units like rem and % are used.</p>
+        </div>
+    </div>
+
+</body>
+</html>

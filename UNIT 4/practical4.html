@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create & Manipulate Elements</title>
+    <style>
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<h2>JavaScript DOM Element Manipulation</h2>
+
+<button onclick="addItem()">Add Item</button>
+<button onclick="removeItem()">Remove Last Item</button>
+<button onclick="modifyItem()">Modify First Item</button>
+
+<ul id="list">
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ul>
+
+<script>
+    // Append (create and add a new element)
+    function addItem() {
+        let newItem = document.createElement("li");   // create element
+        newItem.innerHTML = "New Item";
+        document.getElementById("list").appendChild(newItem);
+    }
+
+    // Remove (delete last child)
+    function removeItem() {
+        let list = document.getElementById("list");
+        if (list.lastElementChild) {
+            list.removeChild(list.lastElementChild);
+        }
+    }
+
+    // Modify (change first child)
+    function modifyItem() {
+        let firstItem = document.getElementById("list").firstElementChild;
+        if (firstItem) {
+            firstItem.innerHTML = "Modified Item";
+        }
+    }
+</script>
+
+</body>
+</html>

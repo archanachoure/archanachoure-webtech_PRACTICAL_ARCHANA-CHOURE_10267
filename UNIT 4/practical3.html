@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Demo</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Mouse & Keyboard Event Listeners</h2>
+
+<button id="btn">Click Me</button>
+<button id="remove">Remove Click Event</button>
+
+<div id="box">Hover Me</div>
+
+<p>Press any key on keyboard</p>
+
+<script>
+    // Mouse click event
+    function showAlert() {
+        alert("Button Clicked!");
+    }
+
+    document.getElementById("btn").addEventListener("click", showAlert);
+
+    // Remove event listener
+    document.getElementById("remove").addEventListener("click", function () {
+        document.getElementById("btn").removeEventListener("click", showAlert);
+        alert("Click event removed");
+    });
+
+    // Mouse hover event
+    document.getElementById("box").addEventListener("mouseover", function () {
+        this.style.backgroundColor = "yellow";
+    });
+
+    document.getElementById("box").addEventListener("mouseout", function () {
+        this.style.backgroundColor = "lightblue";
+    });
+
+    // Keyboard event
+    document.addEventListener("keydown", function (event) {
+        alert("Key pressed: " + event.key);
+    })

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions & Scope</title>
+</head>
+<body>
+
+<h2>JavaScript Function & Scope Demo</h2>
+<button onclick="demoFunction()">Click Me</button>
+
+<script>
+
+    function demoFunction() {
+        var a = 10;
+        let b = 20;
+        const c = 30;
+
+        document.write("Inside function<br>");
+        document.write("var a = " + a + "<br>");
+        document.write("let b = " + b + "<br>");
+        document.write("const c = " + c + "<br>");
+    }
+
+    
+    demoFunction();
+</script>
+
+</body>
+</html>
